@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="output.css">
+
+  <title>Mini Games | Flappy Bird</title>
+</head>
+
+<body class="text-white overflow-y-hidden">
+  <div class="relative w-full h-screen ">
+    <canvas class="w-full h-full bg-[#87ceeb]" id="flappybird" width="400" height="600"></canvas>
+
+    <div id="start-screen" class="absolute inset-0 flex flex-col items-center justify-center gap-6">
+      <img src="../../images/flappybird-bgr.png" alt="Flappy Bird" class="w-64">
+      <p class="text-[#fff] text-sm tracking-widest">SPACE bilan uchirasan</p>
+      <button onclick="startGame()"
+        class="px-10 py-3 bg-[#4caf50] hover:bg-[#43a047] text-white font-semibold rounded-full tracking-wider transition-all duration-200 hover:scale-105">
+        PLAY
+      </button>
+    </div>
+
+    <div id="gameOver-screen"
+      class="absolute inset-0 hidden flex-col items-center justify-center gap-6 bg-indigo-950/20 backdrop-blur-sm">
+      <h1 class="text-5xl font-bold text-white tracking-widest">Game Over</h1>
+      <p class="text-indigo-300 text-sm tracking-wider" id="gameOver-score"></p>
+      <button id="playButton" onclick="restartGame()"
+        class="px-10 py-3 bg-indigo-500 hover:bg-indigo-400 text-white font-semibold rounded-full tracking-wider transition-all duration-200 hover:scale-105">
+        RESTART
+      </button>
+
+      <a href="../../index.html"
+        class="inline-flex items-center gap-2 text-indigo-300 hover:text-white text-sm tracking-wider transition-colors duration-200">
+        ← Boshqa o'yinlar
+      </a>
+    </div>
+  </div>
+</body>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="./flappybird.js"></script>
+
+</html>

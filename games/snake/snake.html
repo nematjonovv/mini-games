@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="output.css">
+  <title>Mini Games | Snake</title>
+</head>
+
+<body class="bg-gray-950 text-white">
+
+  <h1 id="score" class="absolute top-5 left-5">Score: 0</h1>
+  <h1 id="best-score" class="absolute top-5 right-5">Best: 0</h1>
+  <div class="w-full h-screen  flex justify-center items-center">
+    <div class="relative">
+      <canvas id="snake-canvas" width="700" height="400" class="bg-indigo-800"></canvas>
+
+      <div id="start-screen"
+        class="absolute inset-0 flex flex-col items-center justify-center gap-6 bg-indigo-950/80 backdrop-blur-sm">
+        <h1 class="text-5xl font-bold text-white tracking-widest">SNAKE</h1>
+        <p class="text-indigo-300 text-sm tracking-wider">WASD yoki Arrow keys bilan boshqar</p>
+        <button id="playButton" onclick="startGame()"
+          class="px-10 py-3 bg-indigo-500 hover:bg-indigo-400 text-white font-semibold rounded-full tracking-wider transition-all duration-200 hover:scale-105">
+          PLAY
+        </button>
+
+        <a href="../../index.html"
+          class="inline-flex items-center gap-2 text-indigo-300 hover:text-white text-sm tracking-wider transition-colors duration-200">
+          ← Boshqa o'yinlar
+        </a>
+      </div>
+      <div id="gameOver-screen"
+        class="absolute inset-0 hidden flex-col items-center justify-center gap-6 bg-indigo-950/20 backdrop-blur-sm">
+        <h1 class="text-5xl font-bold text-white tracking-widest">Game Over</h1>
+        <p class="text-indigo-300 text-sm tracking-wider" id="gameOver-score"></p>
+        <button id="playButton" onclick="startGame()"
+          class="px-10 py-3 bg-indigo-500 hover:bg-indigo-400 text-white font-semibold rounded-full tracking-wider transition-all duration-200 hover:scale-105">
+          RESTART
+        </button>
+
+        <a href="../../index.html"
+          class="inline-flex items-center gap-2 text-indigo-300 hover:text-white text-sm tracking-wider transition-colors duration-200">
+          ← Boshqa o'yinlar
+        </a>
+      </div>
+    </div>
+
+
+  </div>
+
+</body>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="snake.js"></script>
+
+</html>
